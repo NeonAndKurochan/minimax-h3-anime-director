@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.safetensors
+*.mp4
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.zip
